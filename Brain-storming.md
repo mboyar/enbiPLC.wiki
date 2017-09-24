@@ -1,0 +1,9 @@
+- Altınkaya DIN boxes
+  - https://www.altinkaya.com.tr/index.php?page=shop.browse&option=com_virtuemart&Itemid=27
+- Links
+  - http://www.openplcproject.com/getting-started-linux
+  - http://www.ieeeexplore.ws/document/6970342/
+  - https://www.rexcontrols.com/rex-control-system-raspberry-pi
+  - https://sourceforge.net/projects/mat/
+- This HAT can be use as IO extension
+  - http://www.turta.io/
