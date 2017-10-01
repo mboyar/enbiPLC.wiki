@@ -1,5 +1,6 @@
-- Altınkaya DIN boxes
+- DIN boxes
   - https://www.altinkaya.com.tr/index.php?page=shop.browse&option=com_virtuemart&Itemid=27
+  - http://tr.rsdelivers.com/productlist/search?query=Italtronic
 - Links
   - http://www.openplcproject.com/getting-started-linux
   - http://www.ieeeexplore.ws/document/6970342/
